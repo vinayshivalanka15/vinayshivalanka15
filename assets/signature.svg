@@ -2,7 +2,7 @@
 <rect width="924" height="205" rx="16" fill="#0d1117"/>
 
 <defs><linearGradient id="rule"><stop stop-color="#0d1117"/><stop offset=".5" stop-color="#ff7918"/><stop offset="1" stop-color="#0d1117"/></linearGradient></defs>
-<path d="M86 138H838" stroke="url(#rule)" stroke-width="2"/>
+<rect x="86" y="137" width="752" height="2" fill="url(#rule)"/>
 <g text-anchor="middle">
 <text x="462" y="40" fill="#ff7918" font-family="monospace" font-size="13" font-weight="400" letter-spacing="2.2">THE MOST IMPORTANT PROJECT</text><text x="462" y="105" fill="#f4f6fa" font-family="Arial, sans-serif" font-size="52" font-weight="900" letter-spacing="0">MYSELF.</text><text x="462" y="170" fill="#ff7918" font-family="monospace" font-size="14" font-weight="400" letter-spacing="1">ALWAYS LEARNING. ALWAYS EVOLVING. ALWAYS BUILDING.</text><text x="462" y="191" fill="#adb6c4" font-family="monospace" font-size="11" font-weight="400" letter-spacing="2">SHIVALANKA VINAY</text></g>
 </svg>

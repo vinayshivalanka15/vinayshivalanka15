@@ -30,7 +30,13 @@
 
 [Explore my repositories](https://github.com/vinayshivalanka15?tab=repositories)
 
-<!-- Optional contribution animation goes here after the workflow succeeds. -->
+<div align="center">
+
+### The Contribution Chase
+
+<img src="https://raw.githubusercontent.com/vinayshivalanka15/vinayshivalanka15/pacman-output/pacman-contribution-graph-dark.svg" width="100%" alt="Pac-Man animation generated from Vinay's GitHub contribution calendar">
+
+</div>
 
 ---
 
