@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 924 584" width="924" height="584">
+<rect width="924" height="584" rx="16" fill="#0d1117"/>
+
+<defs>
+  <pattern id="grid" width="31" height="31" patternUnits="userSpaceOnUse">
+    <path d="M31 0H0V31" fill="none" stroke="#202630"/>
+  </pattern>
+  <linearGradient id="divider"><stop stop-color="#492311"/><stop offset=".76" stop-color="#ff7918"/><stop offset="1" stop-color="#492311"/></linearGradient>
+  <radialGradient id="glow"><stop stop-color="#ff7918" stop-opacity=".35"/><stop offset="1" stop-color="#ff7918" stop-opacity="0"/></radialGradient>
+</defs>
+<rect x="28" y="28" width="868" height="346" fill="url(#grid)" opacity=".65"/>
+<g transform="translate(808 146)">
+  <circle r="81" fill="none" stroke="#73370f"/>
+  <circle r="55" fill="none" stroke="#73370f" stroke-dasharray="2 3"/>
+  <g transform="rotate(119)">
+    <animateTransform attributeName="transform" type="rotate" from="119" to="479" dur="9s" repeatCount="indefinite"/>
+    <circle cx="81" r="22" fill="url(#glow)"/>
+    <circle cx="81" r="6.5" fill="#ff7918"/>
+  </g>
+</g>
+<path d="M28 375H896" stroke="url(#divider)" stroke-width="2"/>
+<circle cx="32" cy="410" r="4.5" fill="#ff7918">
+  <animate attributeName="opacity" values="1;.32;1" dur="2.2s" repeatCount="indefinite"/>
+</circle>
+<rect x="330" y="307" width="4" height="16" fill="#ff7918">
+  <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.49;.5;1" dur="1.15s" calcMode="discrete" repeatCount="indefinite"/>
+</rect>
+<text x="28" y="66" fill="#ff7918" font-family="monospace" font-size="14" font-weight="400" letter-spacing="2.3">&lt; DEVELOPER / FOUNDER / BUILDER &gt;</text><text x="26" y="163" fill="#f4f6fa" font-family="Arial, sans-serif" font-size="56" font-weight="900" letter-spacing="0">SHIVALANKA</text><text x="25" y="294" fill="#ff7918" font-family="Arial, sans-serif" font-size="128" font-weight="900" letter-spacing="-2">VINAY.</text><text x="28" y="320" fill="#ff7918" font-family="monospace" font-size="14" font-weight="400" letter-spacing="1.55">My greatest project is myself.</text><text x="28" y="344" fill="#adb6c4" font-family="Arial, sans-serif" font-size="16" font-weight="400" letter-spacing="0">Computer Science &amp; Engineering · Class of 2029</text><text x="47" y="415" fill="#ff7918" font-family="monospace" font-size="14" font-weight="400" letter-spacing="2.1">CURRENTLY BUILDING · MYSELF</text><text x="28" y="475" fill="#f4f6fa" font-family="Arial, sans-serif" font-size="31" font-weight="400" letter-spacing="0">Think like a founder.</text><text x="28" y="522" fill="#ff7918" font-family="Arial, sans-serif" font-size="31" font-weight="400" letter-spacing="0">Build like an engineer.</text><text x="28" y="554" fill="#adb6c4" font-family="Arial, sans-serif" font-size="16" font-weight="400" letter-spacing="0">A work in progress. A vision in motion.</text>
+</svg>

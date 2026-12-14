@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 924 206" width="924" height="206">
+<rect width="924" height="206" rx="16" fill="#0d1117"/>
+
+<path d="M28 24H896" stroke="#30363d"/>
+<rect x="28" y="75" width="868" height="107" rx="10" fill="#161b22" stroke="#30363d"/>
+<path d="M39 75Q28 75 28 86V170Q28 182 39 182" fill="none" stroke="#ff7918" stroke-width="3"/>
+<text x="28" y="58" fill="#ff7918" font-family="monospace" font-size="14" font-weight="400" letter-spacing="2">02 / PROFESSIONAL EXPERIENCE</text><text x="49" y="101" fill="#3de688" font-family="monospace" font-size="13" font-weight="400" letter-spacing="0">✓ INTERNSHIP COMPLETED</text><text x="49" y="133" fill="#f4f6fa" font-family="Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="0">Denvey EduGrow</text><text x="49" y="161" fill="#adb6c4" font-family="Arial, sans-serif" font-size="16" font-weight="400" letter-spacing="0">Full Stack Developer Intern · Frontend · Backend · API Integration</text>
+</svg>
