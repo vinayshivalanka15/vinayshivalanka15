@@ -12,15 +12,17 @@
 
 <img src="assets/terminal.svg" width="100%" alt="Terminal profile for Shivalanka Vinay, former Denvey EduGrow intern, Faravoid co-founder, and undergraduate research assistant. Current project: myself. Future goal: software engineering and entrepreneurship. Online: learning, building, evolving.">
 
-## Selected work
+<img src="assets/build-log.svg" width="100%" alt="02 / The Build Log">
 
-| Project | What I’m working on |
-| --- | --- |
-| **[Faravoid](https://www.faravoid.in/)** | Co-founded a venture focused on building websites and digital experiences. |
-| **Infra-Reach** | Developing a wearable assistive belt that pairs LiDAR with haptic feedback to help people with visual impairments detect nearby obstacles. |
-| **Craftery Café** | Building a café website as a client project through Faravoid. |
-| **Ojapali Research** | Contributing to a faculty-guided study of traditional Ojapali performing arts through dataset curation and preparation. |
-| **Brain MRI Classification** | Academic deep-learning project using EfficientNetB0 for four-class brain MRI image classification. |
+<div align="center">
+<a href="https://www.faravoid.in/"><img src="assets/build-faravoid.svg" width="49%" alt="Faravoid. Co-founded a venture building websites and digital experiences. Active."></a> <img src="assets/build-infra-reach.svg" width="49%" alt="Infra-Reach. Wearable assistive belt using LiDAR and haptic feedback to help people with visual impairments detect nearby obstacles. Building.">
+</div>
+
+<div align="center">
+<img src="assets/build-craftery.svg" width="49%" alt="Craftery. Café website and client project under Faravoid. In progress."> <img src="assets/build-ojapali.svg" width="49%" alt="Ojapali. Faculty-guided research on traditional Ojapali performing arts, including dataset curation and preparation. Ongoing.">
+</div>
+
+**Brain MRI Classification** · Academic deep-learning project using EfficientNetB0 for four-class brain MRI image classification.
 
 <img src="assets/toolkit.svg" width="100%" alt="Engineering toolkit. Core languages: C, Python, JavaScript. Frontend: HTML5, CSS3, React. Backend: Node.js, Express, MongoDB. Creative: Unity, Blender. AI and data: Python, Pandas, Matplotlib, Seaborn, deep learning, EfficientNetB0. Learning roadmap: Docker, AWS, Linux, TypeScript, Next.js, PostgreSQL.">
 
