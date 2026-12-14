@@ -26,6 +26,9 @@ jobs:
         run: |
           test -s dist/pacman-contribution-graph.svg
           test -s dist/pacman-contribution-graph-dark.svg
+      - name: Apply the profile orange palette
+        run: |
+          sed -i -e 's/#0e4429/#532a15/gi' -e 's/#006d32/#934017/gi' -e 's/#26a641/#d95f18/gi' -e 's/#39d353/#ff7918/gi' dist/pacman-contribution-graph-dark.svg
       - name: Publish SVGs to the dedicated output branch
         uses: crazy-max/ghaction-github-pages@v5.1.0
         with:
