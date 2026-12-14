@@ -3,7 +3,7 @@
 <img src="assets/hero.svg" width="100%" alt="Shivalanka Vinay · Developer, Founder, Builder · Computer Science and Engineering, Class of 2029 · Currently building myself. Think like a founder. Build like an engineer.">
 
 [![Faravoid](https://img.shields.io/badge/FARAVOID-0D1117?style=for-the-badge&logo=googlechrome&logoColor=F97316)](https://www.faravoid.in/)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0D1117?style=for-the-badge&logo=linkedin&logoColor=F97316)](https://www.linkedin.com/in/shivalanka-vinay-739216307)
+[![LinkedIn](assets/linkedin.svg)](https://www.linkedin.com/in/shivalanka-vinay-739216307)
 [![Email](https://img.shields.io/badge/EMAIL-0D1117?style=for-the-badge&logo=gmail&logoColor=F97316)](mailto:vinayshivalanka@gmail.com)
 
 </div>
